@@ -1,0 +1,18 @@
+# Name
+name: First Workflow
+
+# Github Action defines many Events (We can hadle them manually. This event waits for user to manually start this workflow)
+on: workflow_dispatch
+
+# These are jobs
+jobs:
+  # first-job is a name which is totally upto you it can be anything first_job, basic etc. 
+  first-job:
+    # the system or OS which will be used to further run the steps
+    runs-on: ubuntu-latest
+    # these are steps which will be followed
+    steps:
+      - name: Print greeting
+        run: echo "Hello World!"
+      - name: Print goodbye
+        run: echo "Done - bye!"
